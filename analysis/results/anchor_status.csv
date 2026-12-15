@@ -1,0 +1,5 @@
+frequency,current_designation,observations,positives,true_positives
+annual,0,6872,151,86
+annual,1,241,138,103
+quarterly,0,12998,206,148
+quarterly,1,478,419,357

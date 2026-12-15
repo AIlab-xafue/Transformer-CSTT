@@ -1,0 +1,31 @@
+{
+  "test_records": 7113,
+  "precision_threshold": 0.8,
+  "alerts": 671,
+  "true_positives": 189,
+  "false_positives": 482,
+  "average_precision": 0.41458812592027455,
+  "largest_prediction_difference": 5.066394805908203e-07,
+  "changed_decisions": 0,
+  "background_logit": 0.7304794192314148,
+  "group_counts": {
+    "TN": 199,
+    "TP": 189,
+    "FN": 100,
+    "FP": 21
+  },
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "shap": "0.49.1",
+  "torch": "2.12.1+cu126",
+  "case_additivity_residuals": {
+    "002740": -0.04197920687369283,
+    "300370": -0.07102973637663768,
+    "000616": -0.01017584716042752,
+    "300029": -0.009937987983013485,
+    "002951": -0.03458730016115075,
+    "002485": -0.003825866663589861,
+    "600185": 0.014887455243991266
+  },
+  "global_median_abs_residual": 0.09325513184480727
+}

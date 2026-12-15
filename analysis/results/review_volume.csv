@@ -1,0 +1,9 @@
+frequency,model,alerts,true_positives
+annual,CSTT,671,189
+annual,CSTT,738,195
+annual,single_window,671,191
+annual,single_window,738,201
+quarterly,CSTT,2091,505
+quarterly,CSTT,2293,515
+quarterly,single_window,2091,513
+quarterly,single_window,2293,525
