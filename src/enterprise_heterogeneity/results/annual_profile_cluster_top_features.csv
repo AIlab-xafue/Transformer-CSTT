@@ -1,0 +1,33 @@
+cluster_id,cluster_label_en,cluster_label_zh,rank,feature,mean_risk_z
+1,C1 Profit-Growth Stress,C1 Profitability and Growth Pressure,1,profit__Roe_2,1.8804471492767334
+1,C1 Profit-Growth Stress,C1 Profitability and Growth Pressure,2,profit__Roa_2,1.7872906923294067
+1,C1 Profit-Growth Stress,C1 Profitability and Growth Pressure,3,profit__Salnpm,1.6441869735717773
+1,C1 Profit-Growth Stress,C1 Profitability and Growth Pressure,4,profit__Salpm,1.641394019126892
+1,C1 Profit-Growth Stress,C1 Profitability and Growth Pressure,5,per_share__BscEPS,1.5158625841140747
+1,C1 Profit-Growth Stress,C1 Profitability and Growth Pressure,6,growth__Niapcrt,1.2694460153579712
+1,C1 Profit-Growth Stress,C1 Profitability and Growth Pressure,7,growth__BscEPSrt,1.26016104221344
+1,C1 Profit-Growth Stress,C1 Profitability and Growth Pressure,8,per_share__Udp_ps,1.107372760772705
+2,C2 Transitional,C2 Neutral Transition,1,solvency__Cdcrt,0.2856024503707886
+2,C2 Transitional,C2 Neutral Transition,2,per_share__Opncf_ps,0.2336791306734085
+2,C2 Transitional,C2 Neutral Transition,3,operation__Actrcbto,0.22833050787448883
+2,C2 Transitional,C2 Neutral Transition,4,per_share__Ncf_ps,0.22580137848854065
+2,C2 Transitional,C2 Neutral Transition,5,growth__Lbrt,0.21623632311820984
+2,C2 Transitional,C2 Neutral Transition,6,cashflow__Ascscvrt,0.1979496330022812
+2,C2 Transitional,C2 Neutral Transition,7,profit__Salgm,0.1962953358888626
+2,C2 Transitional,C2 Neutral Transition,8,growth__Atrt,0.1925346702337265
+3,C3 Low-Risk Fluctuation,C3 Low-Risk Fluctuation,1,operation__Curastto,0.49902743101119995
+3,C3 Low-Risk Fluctuation,C3 Low-Risk Fluctuation,2,per_share__Rev_ps,0.3890312612056732
+3,C3 Low-Risk Fluctuation,C3 Low-Risk Fluctuation,3,operation__Totastto,0.34367164969444275
+3,C3 Low-Risk Fluctuation,C3 Low-Risk Fluctuation,4,growth__Lbrt,0.2909541726112366
+3,C3 Low-Risk Fluctuation,C3 Low-Risk Fluctuation,5,growth__Revrt,0.24585962295532227
+3,C3 Low-Risk Fluctuation,C3 Low-Risk Fluctuation,6,growth__Atrt,0.1798160821199417
+3,C3 Low-Risk Fluctuation,C3 Low-Risk Fluctuation,7,cashflow__Cptexp_da,0.12677690386772156
+3,C3 Low-Risk Fluctuation,C3 Low-Risk Fluctuation,8,operation__Actrcbto,0.11687559634447098
+4,C4 Low-Risk Stable,C4 Low-Risk Stable,1,solvency__Qikrt,0.1728576123714447
+4,C4 Low-Risk Stable,C4 Low-Risk Stable,2,solvency__Curtrt,0.17079536616802216
+4,C4 Low-Risk Stable,C4 Low-Risk Stable,3,solvency__Aslbrt,0.11214227974414825
+4,C4 Low-Risk Stable,C4 Low-Risk Stable,4,solvency__Notie,0.10003159195184708
+4,C4 Low-Risk Stable,C4 Low-Risk Stable,5,solvency__Cashrt,0.07118184119462967
+4,C4 Low-Risk Stable,C4 Low-Risk Stable,6,profit__Salgm,0.05615493282675743
+4,C4 Low-Risk Stable,C4 Low-Risk Stable,7,growth__Lbrt,0.03767532482743263
+4,C4 Low-Risk Stable,C4 Low-Risk Stable,8,operation__Fxastto,-0.047514691948890686

@@ -1,0 +1,7 @@
+model,model_canonical,PR-AUC,AUC,Precision,Recall,F1,threshold,AlertRate,frequency,source_file
+Logistic Regression,Logistic Regression,0.4176,0.9023,0.2409,0.7616,0.366,0.65,0.1466253799168326,quarterly,exp_quarterly/outputs/unified_six_results_20260323_130630.csv
+XGBoost,XGBoost,0.4526,0.9114,0.2139,0.8304,0.3402,0.29,0.18005101376006047,quarterly,exp_quarterly/outputs/unified_six_results_20260323_130630.csv
+CNN,CNN,0.3673,0.8856,0.2121,0.7728,0.3329,0.01,0.16898395093293836,quarterly,exp_quarterly/outputs/unified_six_results_20260323_130630.csv
+LSTM,LSTM,0.3993,0.8982,0.218,0.8032,0.3429,0.01,0.1708780271280782,quarterly,exp_quarterly/outputs/unified_six_results_20260323_130630.csv
+Transformer-5y,Transformer-5y,0.4335,0.9198,0.229,0.84,0.3598,0.46,0.17012291623730882,quarterly,exp_quarterly/outputs/unified_six_results_20260323_130630.csv
+Transformer-135y (best_q),Transformer-135y,0.448671237873313,0.910977511477706,0.2415112386417982,0.808,0.37187039764359353,0.59,0.1551647373107747,quarterly,exp_quarterly/outputs/unified_six_results_20260323_130630.csv

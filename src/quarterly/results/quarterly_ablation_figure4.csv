@@ -1,0 +1,6 @@
+variant,PR-AUC,delta_PR-AUC
+Full,0.4487,0.0000
+w/o Cross-Scale,0.3851,-0.0636
+gate=0,0.3851,-0.0636
+gate=1,0.3843,-0.0644
+w/o Residual,0.4336,-0.0151
