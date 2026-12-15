@@ -1,0 +1,53 @@
+table,column,description
+cashflow,Scode,Stock code
+cashflow,Date,Financial statement date
+cashflow,Salcsflrt,Operating cash flow to sales
+cashflow,Opncf_ni,Operating cash flow to operating income
+cashflow,Cptexp_da,Capital expenditures to depreciation and amortization
+cashflow,Opncf_rev,Operating cash flow to total operating revenue
+cashflow,Csopindex,Cash operating index
+cashflow,Ascscvrt,Cash return on total assets (%)
+growth,Scode,Stock code
+growth,Date,Financial statement date
+growth,BscEPSrt,Basic EPS growth (%)
+growth,Revrt,Total operating revenue growth (%)
+growth,Niapcrt,Growth in net income attributable to parent shareholders (%)
+growth,Opncfrt,Operating cash flow growth (%)
+growth,Lbrt,Total liabilities growth (%)
+growth,Atrt,Total assets growth (%)
+operation,Scode,Stock code
+operation,Date,Financial statement date
+operation,Ivtyto,Inventory turnover
+operation,Actrcbto,Accounts receivable turnover
+operation,Curastto,Current asset turnover
+operation,Wkcaptto,Working capital turnover
+operation,Fxastto,Fixed asset turnover
+operation,Totastto,Total asset turnover
+per_share,Scode,Stock code
+per_share,Date,Financial statement date
+per_share,BscEPS,Basic earnings per share
+per_share,NasvlBPS,Book value per share
+per_share,Opncf_ps,Operating cash flow per share
+per_share,Rev_ps,Total operating revenue per share
+per_share,Udp_ps,Retained earnings per share
+per_share,Ncf_ps,Net cash flow per share
+profit,Scode,Stock code
+profit,Date,Financial statement date
+profit,Roa_2,Return on average assets (%)
+profit,Roe_2,Return on average equity (%)
+profit,Salnpm,Net profit margin (%)
+profit,Salgm,Gross profit margin (%)
+profit,Salpm,Operating profit margin (%)
+profit,Fiexprt,Financial expense ratio (%)
+solvency,Scode,Stock code
+solvency,Date,Financial statement date
+solvency,Curtrt,Current ratio
+solvency,Qikrt,Quick ratio
+solvency,Cashrt,Cash ratio
+solvency,Aslbrt,Liabilities-to-assets ratio
+solvency,Notie,Interest coverage ratio
+solvency,Cdcrt,Cash to total debt ratio
+st_events,SCode,Stock code
+st_events,AnncDate,Announcement date
+st_events,ImpDate,Effective date
+st_events,TCat,Treatment event
