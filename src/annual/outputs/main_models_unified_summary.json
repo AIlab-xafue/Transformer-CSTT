@@ -1,0 +1,13 @@
+[
+  {
+    "precision_floor": 0.31,
+    "top_PR-AUC_model": "Transformer-135y",
+    "top_PR-AUC": 0.41458812592027455,
+    "top_Recall_model": "Transformer-5y",
+    "top_Recall": 0.6955017301038062,
+    "ours_PR-AUC": 0.41458812592027455,
+    "ours_Recall": 0.6539792387543253,
+    "ours_Precision": 0.2816691505216095,
+    "ours_threshold": 0.8
+  }
+]

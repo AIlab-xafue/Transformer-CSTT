@@ -1,0 +1,13 @@
+{
+  "official_threshold": 0.8,
+  "explained_subset_size": 509,
+  "background_size": 64,
+  "positive_in_subset": 289,
+  "negative_in_subset": 220,
+  "group_counts": {
+    "TN": 199,
+    "TP": 195,
+    "FN": 94,
+    "FP": 21
+  }
+}

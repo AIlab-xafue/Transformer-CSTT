@@ -1,0 +1,60 @@
+{
+  "ablation": "no_residual_tokens",
+  "description": "Use absolute scale tokens instead of residual cross-scale tokens",
+  "exp_tag": "annual_ablation_no_residual_tokens",
+  "device": "cpu",
+  "epochs": 10,
+  "sampler_positive_target": 0.14,
+  "pos_weight_scale": 0.6,
+  "rank_loss_weight": 0.0,
+  "val_constraints": {
+    "min_precision": 0.31,
+    "max_alert_rate": 0.22,
+    "beta": 2.0,
+    "prauc_tolerance": 0.004
+  },
+  "best_checkpoint": 10,
+  "val_auc": 0.925830554172706,
+  "val_pr": 0.4010055343329499,
+  "val_operating_point": {
+    "threshold": 0.8,
+    "precision": 0.3211920529801324,
+    "recall": 0.697841726618705,
+    "f1": 0.4399092970521542,
+    "alert_rate": 0.08869309838472834,
+    "tn": 3061,
+    "fp": 205,
+    "fn": 42,
+    "tp": 97
+  },
+  "test_auc": 0.9191069987059717,
+  "test_pr": 0.4048597214322009,
+  "test_operating_point": {
+    "threshold": 0.8,
+    "precision": 0.28293413173652693,
+    "recall": 0.6539792387543253,
+    "f1": 0.3949843260188088,
+    "alert_rate": 0.09391255447771686,
+    "tn": 6345,
+    "fp": 479,
+    "fn": 100,
+    "tp": 189
+  },
+  "explain": {
+    "w_mean": [
+      0.16153515875339508,
+      0.48586905002593994,
+      0.35259655117988586
+    ],
+    "w_std": [
+      0.2643287777900696,
+      0.3657988905906677,
+      0.3683154284954071
+    ],
+    "gate_mean": 0.1395304799079895,
+    "gate_std": 0.016164131462574005,
+    "gate_p50": 0.13933129608631134,
+    "gate_p90": 0.15948157012462616,
+    "gate_p99": 0.18189726769924164
+  }
+}

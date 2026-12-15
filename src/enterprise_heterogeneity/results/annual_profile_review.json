@@ -1,0 +1,62 @@
+{
+  "train_max_year": 2020,
+  "test_min_year": 2022,
+  "cluster_k_review": [
+    {
+      "k": 3,
+      "silhouette": 0.2413954560702795
+    },
+    {
+      "k": 4,
+      "silhouette": 0.2721884704004071
+    },
+    {
+      "k": 5,
+      "silhouette": 0.19235656200384516
+    },
+    {
+      "k": 6,
+      "silhouette": 0.19264643119195407
+    }
+  ],
+  "selected_k": 4,
+  "main_threshold": 0.8,
+  "feature_orientation": {
+    "solvency__Curtrt": -1.0,
+    "solvency__Qikrt": -1.0,
+    "solvency__Cashrt": -1.0,
+    "solvency__Aslbrt": 1.0,
+    "solvency__Notie": -1.0,
+    "solvency__Cdcrt": -1.0,
+    "growth__BscEPSrt": -1.0,
+    "growth__Revrt": -1.0,
+    "growth__Niapcrt": -1.0,
+    "growth__Opncfrt": -1.0,
+    "growth__Lbrt": -1.0,
+    "growth__Atrt": -1.0,
+    "operation__Ivtyto": 1.0,
+    "operation__Actrcbto": -1.0,
+    "operation__Curastto": -1.0,
+    "operation__Wkcaptto": 1.0,
+    "operation__Fxastto": 1.0,
+    "operation__Totastto": -1.0,
+    "per_share__BscEPS": -1.0,
+    "per_share__NasvlBPS": -1.0,
+    "per_share__Opncf_ps": -1.0,
+    "per_share__Rev_ps": -1.0,
+    "per_share__Udp_ps": -1.0,
+    "per_share__Ncf_ps": -1.0,
+    "cashflow__Salcsflrt": -1.0,
+    "cashflow__Opncf_ni": -1.0,
+    "cashflow__Cptexp_da": -1.0,
+    "cashflow__Opncf_rev": -1.0,
+    "cashflow__Csopindex": -1.0,
+    "cashflow__Ascscvrt": -1.0,
+    "profit__Roa_2": -1.0,
+    "profit__Roe_2": -1.0,
+    "profit__Salnpm": -1.0,
+    "profit__Salgm": -1.0,
+    "profit__Salpm": -1.0,
+    "profit__Fiexprt": 1.0
+  }
+}

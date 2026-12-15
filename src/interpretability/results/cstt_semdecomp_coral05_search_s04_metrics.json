@@ -1,0 +1,58 @@
+{
+  "exp_tag": "cstt_semdecomp_coral05_search_s04",
+  "device": "cpu",
+  "sampler_positive_target": 0.14,
+  "pos_weight_scale": 0.6,
+  "rank_loss_weight": 0.0,
+  "rank_margin": 0.0,
+  "val_constraints": {
+    "min_precision": 0.31,
+    "max_alert_rate": 0.22,
+    "beta": 2.0,
+    "prauc_tolerance": 0.004
+  },
+  "best_checkpoint": 10,
+  "val_auc": 0.927031063452973,
+  "val_pr": 0.3985189204079292,
+  "val_operating_point": {
+    "threshold": 0.8,
+    "precision": 0.3157894736842105,
+    "recall": 0.6906474820143885,
+    "f1": 0.43340857787810383,
+    "alert_rate": 0.08928046989720999,
+    "tn": 3058,
+    "fp": 208,
+    "fn": 43,
+    "tp": 96
+  },
+  "test_auc": 0.9198792578199475,
+  "test_pr": 0.41458812592027455,
+  "test_operating_point": {
+    "threshold": 0.8,
+    "precision": 0.2816691505216095,
+    "recall": 0.6539792387543253,
+    "f1": 0.39375,
+    "alert_rate": 0.09433431744692816,
+    "tn": 6342,
+    "fp": 482,
+    "fn": 100,
+    "tp": 189
+  },
+  "explain": {
+    "w_mean": [
+      0.42213964462280273,
+      0.575552761554718,
+      0.00230705039575696
+    ],
+    "w_std": [
+      0.3603823184967041,
+      0.36071041226387024,
+      0.04343539476394653
+    ],
+    "gate_mean": 0.15286360681056976,
+    "gate_std": 0.03234153985977173,
+    "gate_p50": 0.14921756088733673,
+    "gate_p90": 0.19512392580509186,
+    "gate_p99": 0.24832555651664734
+  }
+}

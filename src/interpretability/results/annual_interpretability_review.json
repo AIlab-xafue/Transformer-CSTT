@@ -1,0 +1,9 @@
+{
+  "official_test_pr_auc": 0.41458812592027455,
+  "official_threshold": 0.8,
+  "recomputed_test_pr_auc": 0.41458812592027455,
+  "recomputed_auc": 0.9198792578199475,
+  "recomputed_precision": 0.2816691505216095,
+  "recomputed_recall": 0.6539792387543253,
+  "recomputed_alert_rate": 0.09433431744692816
+}

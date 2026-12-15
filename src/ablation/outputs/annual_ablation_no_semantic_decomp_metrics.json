@@ -1,0 +1,60 @@
+{
+  "ablation": "no_semantic_decomp",
+  "description": "Disable semantic level/trend/shock decomposition",
+  "exp_tag": "annual_ablation_no_semantic_decomp",
+  "device": "cpu",
+  "epochs": 10,
+  "sampler_positive_target": 0.14,
+  "pos_weight_scale": 0.6,
+  "rank_loss_weight": 0.0,
+  "val_constraints": {
+    "min_precision": 0.31,
+    "max_alert_rate": 0.22,
+    "beta": 2.0,
+    "prauc_tolerance": 0.004
+  },
+  "best_checkpoint": 8,
+  "val_auc": 0.9257887015555958,
+  "val_pr": 0.39964675457036014,
+  "val_operating_point": {
+    "threshold": 0.79,
+    "precision": 0.3180428134556575,
+    "recall": 0.7482014388489209,
+    "f1": 0.44635193133047213,
+    "alert_rate": 0.0960352422907489,
+    "tn": 3043,
+    "fp": 223,
+    "fn": 35,
+    "tp": 104
+  },
+  "test_auc": 0.9203168544157199,
+  "test_pr": 0.40306210433058964,
+  "test_operating_point": {
+    "threshold": 0.79,
+    "precision": 0.264,
+    "recall": 0.6851211072664359,
+    "f1": 0.3811357074109721,
+    "alert_rate": 0.10544074230282581,
+    "tn": 6272,
+    "fp": 552,
+    "fn": 91,
+    "tp": 198
+  },
+  "explain": {
+    "w_mean": [
+      0.057112183421850204,
+      0.039483048021793365,
+      0.9034080505371094
+    ],
+    "w_std": [
+      0.20483437180519104,
+      0.1618848294019699,
+      0.2701739966869354
+    ],
+    "gate_mean": 0.13845586776733398,
+    "gate_std": 0.02411360666155815,
+    "gate_p50": 0.13468392193317413,
+    "gate_p90": 0.17172642052173615,
+    "gate_p99": 0.20638161897659302
+  }
+}

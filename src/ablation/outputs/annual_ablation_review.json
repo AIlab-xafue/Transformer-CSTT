@@ -1,0 +1,7 @@
+{
+  "official_search_s04_test_pr": 0.41458812592027455,
+  "official_search_s04_threshold": 0.8,
+  "retrained_full_test_pr": 0.41458812592027455,
+  "retrained_full_threshold": 0.8,
+  "delta_pr_auc": 0.0
+}

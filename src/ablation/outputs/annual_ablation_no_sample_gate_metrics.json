@@ -1,0 +1,60 @@
+{
+  "ablation": "no_sample_gate",
+  "description": "Force the sample-wise gate to 1 and always add the delta branch",
+  "exp_tag": "annual_ablation_no_sample_gate",
+  "device": "cpu",
+  "epochs": 10,
+  "sampler_positive_target": 0.14,
+  "pos_weight_scale": 0.6,
+  "rank_loss_weight": 0.0,
+  "val_constraints": {
+    "min_precision": 0.31,
+    "max_alert_rate": 0.22,
+    "beta": 2.0,
+    "prauc_tolerance": 0.004
+  },
+  "best_checkpoint": 10,
+  "val_auc": 0.926185200033482,
+  "val_pr": 0.37658846090844333,
+  "val_operating_point": {
+    "threshold": 0.8,
+    "precision": 0.3146853146853147,
+    "recall": 0.6474820143884892,
+    "f1": 0.4235294117647059,
+    "alert_rate": 0.08399412628487518,
+    "tn": 3070,
+    "fp": 196,
+    "fn": 49,
+    "tp": 90
+  },
+  "test_auc": 0.9198929485593286,
+  "test_pr": 0.3834766842640079,
+  "test_operating_point": {
+    "threshold": 0.8,
+    "precision": 0.2850609756097561,
+    "recall": 0.6470588235294118,
+    "f1": 0.39576719576719577,
+    "alert_rate": 0.09222550260087164,
+    "tn": 6355,
+    "fp": 469,
+    "fn": 102,
+    "tp": 187
+  },
+  "explain": {
+    "w_mean": [
+      0.005812205374240875,
+      0.011530793271958828,
+      0.9826568961143494
+    ],
+    "w_std": [
+      0.07034110277891159,
+      0.10068591684103012,
+      0.12651853263378143
+    ],
+    "gate_mean": 1.0,
+    "gate_std": 0.0,
+    "gate_p50": 1.0,
+    "gate_p90": 1.0,
+    "gate_p99": 1.0
+  }
+}

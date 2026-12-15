@@ -1,0 +1,55 @@
+{
+  "protocol_id": "archived_pipeline_v1",
+  "frequency": "annual",
+  "model": "XGBoost",
+  "best_params": {
+    "n_estimators": 600,
+    "learning_rate": 0.03,
+    "max_depth": 4,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "objective": "binary:logistic",
+    "eval_metric": "aucpr",
+    "random_state": 42,
+    "scale_pos_weight": 17.879261363636363,
+    "n_jobs": 4
+  },
+  "threshold_source": "validation only",
+  "threshold": 0.66,
+  "validation_metrics": {
+    "PR-AUC": 0.4492567197679775,
+    "AUC": 0.9247489944358047,
+    "Precision": 0.3233333333333333,
+    "Recall": 0.697841726618705,
+    "F1": 0.4419134396355353,
+    "threshold": 0.66,
+    "AlertRate": 0.0881057268722467,
+    "TN": 3063,
+    "FP": 203,
+    "FN": 42,
+    "TP": 97
+  },
+  "test_metrics": {
+    "PR-AUC": 0.3816031311719115,
+    "AUC": 0.9069044934020778,
+    "Precision": 0.24625,
+    "Recall": 0.6816608996539792,
+    "F1": 0.36179981634527086,
+    "threshold": 0.66,
+    "AlertRate": 0.1124701251230142,
+    "TN": 6221,
+    "FP": 603,
+    "FN": 92,
+    "TP": 197
+  },
+  "elapsed_seconds": 9.56944360000034,
+  "software": {
+    "python": "3.10.19",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.6.1",
+    "xgboost": "3.2.0"
+  },
+  "artifact_origin": "Independent retraining with the archived protocol"
+}

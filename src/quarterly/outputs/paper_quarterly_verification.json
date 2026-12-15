@@ -1,0 +1,68 @@
+[
+  {
+    "model": "Logistic Regression",
+    "ok": true,
+    "PR-AUC_diff": 4.270563292790852e-05,
+    "AUC_diff": 3.297019687176217e-05,
+    "Precision_diff": 9.311740890693976e-06,
+    "Recall_diff": 0.0,
+    "F1_diff": 1.3071895424821012e-05,
+    "threshold_diff": 0.0,
+    "AlertRate_diff": 5.667871828707316e-06
+  },
+  {
+    "model": "XGBoost",
+    "ok": true,
+    "PR-AUC_diff": 9.767722246034616e-07,
+    "AUC_diff": 1.0287137187647843e-05,
+    "Precision_diff": 3.239901071722118e-05,
+    "Recall_diff": 0.0,
+    "F1_diff": 1.6322517207456588e-05,
+    "threshold_diff": 5.551115123125783e-17,
+    "AlertRate_diff": 2.726784139017724e-05
+  },
+  {
+    "model": "CNN",
+    "ok": true,
+    "PR-AUC_diff": 3.064368129379602e-05,
+    "AUC_diff": 6.536456306882599e-06,
+    "Precision_diff": 2.1212121212116353e-05,
+    "Recall_diff": 0.0,
+    "F1_diff": 2.6119917298395023e-05,
+    "threshold_diff": 0.0,
+    "AlertRate_diff": 1.6898395093251084e-05
+  },
+  {
+    "model": "LSTM",
+    "ok": true,
+    "PR-AUC_diff": 4.575983813270845e-05,
+    "AUC_diff": 1.1314294607323028e-05,
+    "Precision_diff": 0.0001180555555555518,
+    "Recall_diff": 0.0,
+    "F1_diff": 0.00012089450324342943,
+    "threshold_diff": 0.0,
+    "AlertRate_diff": 9.258729756739248e-05
+  },
+  {
+    "model": "Transformer-5y",
+    "ok": true,
+    "PR-AUC_diff": 7.255242847059584e-07,
+    "AUC_diff": 1.9687183876682113e-05,
+    "Precision_diff": 4.230266027038798e-05,
+    "Recall_diff": 0.0,
+    "F1_diff": 3.550376970529179e-05,
+    "threshold_diff": 0.0,
+    "AlertRate_diff": 3.1432234047695795e-05
+  },
+  {
+    "model": "Transformer-135y (best_q)",
+    "ok": true,
+    "PR-AUC_diff": 7.68361581920951e-06,
+    "AUC_diff": 0.0,
+    "Precision_diff": 0.0,
+    "Recall_diff": 0.0,
+    "F1_diff": 5.551115123125783e-17,
+    "threshold_diff": 0.0,
+    "AlertRate_diff": 0.0
+  }
+]

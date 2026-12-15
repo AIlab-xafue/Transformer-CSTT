@@ -1,0 +1,60 @@
+{
+  "ablation": "no_cross_scale",
+  "description": "Remove the whole cross-scale interaction and keep the 5y base branch only",
+  "exp_tag": "annual_ablation_no_cross_scale",
+  "device": "cpu",
+  "epochs": 10,
+  "sampler_positive_target": 0.14,
+  "pos_weight_scale": 0.6,
+  "rank_loss_weight": 0.0,
+  "val_constraints": {
+    "min_precision": 0.31,
+    "max_alert_rate": 0.22,
+    "beta": 2.0,
+    "prauc_tolerance": 0.004
+  },
+  "best_checkpoint": 10,
+  "val_auc": 0.9234361439201364,
+  "val_pr": 0.38336116990635066,
+  "val_operating_point": {
+    "threshold": 0.8,
+    "precision": 0.31290322580645163,
+    "recall": 0.697841726618705,
+    "f1": 0.43207126948775054,
+    "alert_rate": 0.09104258443465492,
+    "tn": 3053,
+    "fp": 213,
+    "fn": 42,
+    "tp": 97
+  },
+  "test_auc": 0.9211017901402336,
+  "test_pr": 0.39124292223816387,
+  "test_operating_point": {
+    "threshold": 0.8,
+    "precision": 0.27467811158798283,
+    "recall": 0.6643598615916955,
+    "f1": 0.38866396761133604,
+    "alert_rate": 0.09827077182623366,
+    "tn": 6317,
+    "fp": 507,
+    "fn": 97,
+    "tp": 192
+  },
+  "explain": {
+    "w_mean": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "w_std": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gate_mean": 0.0,
+    "gate_std": 0.0,
+    "gate_p50": 0.0,
+    "gate_p90": 0.0,
+    "gate_p99": 0.0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "model": "Transformer-135y",
+  "selection_rule": {
+    "min_precision": 0.31,
+    "max_alert_rate": 0.22,
+    "beta": 2.0,
+    "prauc_tolerance": 0.004
+  },
+  "metrics": {
+    "model": "Transformer-135y (auto_h05)",
+    "model_canonical": "Transformer-135y",
+    "PR-AUC": 0.4145881259202745,
+    "AUC": 0.9198792578199476,
+    "Precision": 0.2816691505216095,
+    "Recall": 0.6539792387543253,
+    "F1": 0.39375,
+    "threshold": 0.8,
+    "AlertRate": 0.0943343174469281,
+    "frequency": "annual",
+    "source_file": "best/main_models_unified/outputs/table_auto_h05_main.csv"
+  }
+}
